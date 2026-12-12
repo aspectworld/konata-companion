@@ -2,6 +2,8 @@
 konata reacts to your inconsistencies in python, wow
 (the text is a little off but i cba)
 
+This is my first time using JS, no idea what im doing, just wanted this extension
+
 ## Requirements
 - VS Code 1.80 or newer
 - Pylance extension
