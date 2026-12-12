@@ -1,0 +1,28 @@
+{
+  "name": "konata-companion",
+  "displayName": "Konata Companion",
+  "description": "A Konata companion that reacts to Python errors",
+  "version": "0.0.1",
+  "repository": { "type": "git", "url": "https://github.com/AspectWorld/konata-companion.git" },
+  "publisher": "AspectWorld",
+  "engines": { "vscode": "^1.80.0" },
+  "main": "./extension.js",
+  "activationEvents": ["onLanguage:python", "onView:konata.view"],
+  "contributes": {
+    "viewsContainers": {
+      "panel": [
+        { "id": "konata", "title": "Konata", "icon": "media/konata_idle.png" }
+      ]
+    },
+    "views": {
+      "konata": [
+        {
+          "type": "webview",
+          "id": "konata.view",
+          "name": "Konata",
+          "icon": "media/konata_idle.png"
+        }
+      ]
+    }
+  }
+}
